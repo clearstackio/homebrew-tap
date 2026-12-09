@@ -3,7 +3,9 @@
 Homebrew casks for [ClearStack](https://clearstack.io) apps.
 
 ```bash
-brew install --cask clearstackio/tap/clearview
+brew tap clearstackio/tap
+brew trust clearstackio/tap   # Homebrew loads casks from other taps only once you trust them
+brew install --cask clearview
 ```
 
 | Cask | App |

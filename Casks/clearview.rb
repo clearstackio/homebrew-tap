@@ -7,7 +7,7 @@ cask "clearview" do
 
   url "https://github.com/clearstackio/clearview/releases/download/v#{version}/ClearView-#{arch}.dmg"
   name "ClearView"
-  desc "Monitor your Mac and your servers over plain SSH, from the menu bar"
+  desc "Server and local machine monitor over plain SSH, from the menu bar"
   homepage "https://clearstackio.github.io/clearview/"
 
   livecheck do
@@ -16,7 +16,7 @@ cask "clearview" do
   end
 
   auto_updates true
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "ClearView.app"
 
