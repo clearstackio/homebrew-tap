@@ -1,9 +1,9 @@
 cask "clearview" do
   arch arm: "apple-silicon", intel: "intel"
 
-  version "0.1.0"
-  sha256 arm:   "e7fb4c25915ea60bf93d12d65325d5dfb86515ef96d648d7e98bbd05a2e579ad",
-         intel: "d4d5420d4b2c71eb67a949218cc5f38d89ee047adfb4b365dc3cb4f7162d2510"
+  version "0.1.1"
+  sha256 arm:   "30ab75f2249ced8c31033fb850056f5fed7c578f39b4e88c89564e85de6fd953",
+         intel: "f1c47d7ab92c48e283afcbeb444c5a9b046cabb96563dd5221f6712d3e1bd656"
 
   url "https://github.com/clearstackio/clearview/releases/download/v#{version}/ClearView-#{arch}.dmg"
   name "ClearView"
